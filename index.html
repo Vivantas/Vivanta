@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivanta's Magical World 🌟</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="day-mode">
+    <!-- Floating Background Elements -->
+    <div class="bg-elements" id="bg-elements"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-links">
+            <a href="#home"><i class="fas fa-home"></i></a>
+            <a href="#about"><i class="fas fa-star"></i></a>
+            <a href="#coding"><i class="fas fa-code"></i></a>
+            <a href="#music"><i class="fas fa-music"></i></a>
+            <a href="#hobbies"><i class="fas fa-gamepad"></i></a>
+            <a href="#garden"><i class="fas fa-trophy"></i></a>
+        </div>
+        <button id="theme-toggle" class="theme-btn">✨</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="avatar-wrapper">
+                <div class="avatar">👧</div>
+                <div class="glow-ring"></div>
+            </div>
+            <h1 class="bounce-text">Welcome to <br>Vivanta's World!</h1>
+            <p class="subtitle">3rd Grade Explorer @ St. Joseph's</p>
+            <div class="location-tag">📍 Kilcock, Ireland</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content-section">
+        <div class="card glass">
+            <h2>🌟 My Adventure</h2>
+            <div class="story-grid">
+                <div class="story-text">
+                    <p>Hi! I'm Vivanta. I go to <strong>St. Joseph’s National School</strong> in Kilcock. Every day is a new quest! Whether I'm solving puzzles in class or playing with my friends, I love exploring the magic in everything.</p>
+                </div>
+                <div class="floating-icons">
+                    <div class="float-icon">📚</div>
+                    <div class="float-icon">🎨</div>
+                    <div class="float-icon">🚀</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coding Zone -->
+    <section id="coding" class="content-section">
+        <div class="card glass-neon">
+            <h2>🐍 Python Coding Zone</h2>
+            <div class="coding-playground">
+                <div class="code-header">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="tab">magic_spell.py</span>
+                </div>
+                <pre class="code-area">
+<span class="keyword">import</span> rainbow
+<span class="keyword">def</span> <span class="func">cast_spell</span>():
+    vivanta = Girl(<span class="str">"Vivanta"</span>)
+    vivanta.level_up()
+    <span class="keyword">return</span> <span class="str">"Success! ✨"</span>
+                </pre>
+                <button class="run-btn" onclick="celebrate('coding')">Run Code! ▶️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Corner -->
+    <section id="music" class="content-section">
+        <div class="card glass-pink">
+            <h2>🎹 Music Corner</h2>
+            <div class="piano">
+                <div class="key" data-note="C" onclick="playKey('C')"><span>do</span></div>
+                <div class="key" data-note="D" onclick="playKey('D')"><span>re</span></div>
+                <div class="key" data-note="E" onclick="playKey('E')"><span>mi</span></div>
+                <div class="key" data-note="F" onclick="playKey('F')"><span>fa</span></div>
+                <div class="key" data-note="G" onclick="playKey('G')"><span>so</span></div>
+                <div class="key" data-note="A" onclick="playKey('A')"><span>la</span></div>
+                <div class="key" data-note="B" onclick="playKey('B')"><span>ti</span></div>
+            </div>
+            <p class="hint">Tap the keys to make magic! ✨</p>
+        </div>
+    </section>
+
+    <!-- Hobbies Zone -->
+    <section id="hobbies" class="content-section">
+        <div class="hobby-grid">
+            <div class="hobby-card blue" onclick="celebrate('swimming')">
+                <div class="hobby-icon">🏊‍♀️</div>
+                <h3>Swimming</h3>
+                <p>Splashing Fun!</p>
+            </div>
+            <div class="hobby-card orange" onclick="celebrate('badminton')">
+                <div class="hobby-icon">🏸</div>
+                <h3>Badminton</h3>
+                <p>Super Smasher!</p>
+            </div>
+            <div class="hobby-card purple" onclick="celebrate('dancing')">
+                <div class="hobby-icon">💃</div>
+                <h3>Dancing</h3>
+                <p>Groovy Moves!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievement Garden -->
+    <section id="garden" class="content-section">
+        <div class="card glass">
+            <h2>🏆 Achievement Garden</h2>
+            <div class="garden-grid" id="badge-container">
+                <div class="badge locked" id="badge-code">💻<br><span>Coder</span></div>
+                <div class="badge locked" id="badge-music">🎵<br><span>Musician</span></div>
+                <div class="badge locked" id="badge-hobby">⭐<br><span>Pro</span></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
